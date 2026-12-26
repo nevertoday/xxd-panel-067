@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 067｜Everyday Humor Drawing: turns the funniest or most touching moment of a photo into a private observation-notebook page drawn in only two fixed hand-drawn inks, a crisp crayon- or ballpoint-like blue and a warm vermilion-to-tomato red, regardless of the photo's colours — thin, loose, slightly crooked lines, small partial fills, arrows and marks, one narrative centre placed off-centre on a near-white paper ground with wide whitespace, and short words, exclamations or onomatopoeia in small, childlike handwriting. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-067 or asks for red-and-blue ink doodles, humorous daily-life sketches or two-colour notebook drawings from a photo.",
-  "short_description": "日常幽默画：只用固定的红蓝两色手绘墨，把照片画成幽默温柔的私人观察笔记",
+  "short_description": "红蓝蜡笔画·徒手抖线速写·随身观察本：只用固定的红蓝两色手绘墨，把照片画成幽默温柔的私人观察笔记",
   "zh-CN": {
-    "name": "日常幽默画",
+    "name": "红蓝蜡笔画·徒手抖线速写·随身观察本",
+    "old_name": "日常幽默画",
+    "open": "白纸上只用红蓝两支蜡笔，蓝线歪斜着把轮廓勾出来，要紧的地方就涂番茄红，旁边还插着歪扭的短句。",
+    "points": [
+      {
+        "title": "圆墨镜涂出了蜡笔粉感",
+        "text": "戴针织帽的大叔那张，原图是平整的印刷网点。成品拿粗蜡笔密密地涂，圆墨镜的底色涂成番茄红，笔道里还露着白纸纹。整张脸都是蓝线，眼睛先被两片红镜片拽过去，冷硬的海报一下子有了手画的热乎劲。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "红字顺嘴唱了个反调",
+        "text": "眨眼女孩那张本来顶着大字「HER」，蓝蜡笔把碎发边缘画得毛糙，左边歪着写上红字「just me」，配了颗心。红字正好接住红唇，还唱着反调把「她」改成了「就我」。",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "红蓝两色得先分好工：蓝色托底，勾轮廓、涂头发和衣服；番茄红抢眼，只给局部填色、符号和要紧的字。提示词里写死两种颜色不均分，主次就清楚了。",
+    "trick_prompt": "浅白微纹纸面，只用蓝红粗蜡笔手绘；蓝线歪斜勾轮廓排线托底，番茄红作局部点涂与重点字，手写短句红蓝混用；线条抖动断开，大片留白。",
+    "when": "带点戏谑感的照片：朋友做鬼脸、戴墨镜的抓拍、贴满便签的创意人像。",
     "tagline": "只用红蓝两色手绘墨，把照片里的一个有趣瞬间记成一页私人观察笔记。",
     "look": "不管原照片是什么颜色，画面只用两种固定墨色：清爽的蜡笔或圆珠笔蓝，和温暖的朱红或番茄红。照片被压缩成一个主要动作或关系，线条纤细、松弛、有点歪，局部填一点色，旁边散着几个箭头、短线或小符号。主体偏在一边，周围是大片接近白色的纸面。文字是小小的、基线不齐的手写字，可能是一个词、一声感叹或拟声词。",
     "traits": ["固定红蓝", "手绘双墨", "童真幽默", "生活观察", "极浅纸底", "手写短句"],
