@@ -1,7 +1,7 @@
 interface:
   display_name: "/xxd-panel-067"
   short_description: "红蓝蜡笔画·徒手抖线速写·随身观察本：只用固定的红蓝两色手绘墨，把照片画成幽默温柔的私人观察笔记"
-  default_prompt: "Use $xxd-panel-067 to turn my photo into Everyday Humor Drawing artwork."
+  default_prompt: "Use $xxd-panel-067 to turn my photo into Red-Blue Crayon artwork."
 
 policy:
   allow_implicit_invocation: true

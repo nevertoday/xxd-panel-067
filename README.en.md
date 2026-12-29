@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 067｜Everyday Humor Drawing
+# XXD Panel 067｜Red-Blue Crayon · Wobbly Line Sketch · Pocket Notebook
 
 **Records a funny moment from your photo as a private notebook page, drawn only in red and blue ink.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Just two crayons on white paper, red and blue. Wobbly blue lines sketch the outline, tomato red fills the spots that matter, and short, crooked phrases sit beside the drawing.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="Round sunglasses get a chalky crayon fill"><br><strong>Round sunglasses get a chalky crayon fill</strong><br>In the knit-beanie portrait, the original poster is made of flat halftone dots. The finished drawing layers on thick crayon, filling the background of the round sunglass lenses with tomato red and leaving white paper grain peeking through the strokes. With the whole face drawn in blue lines, the two red lenses pull your eyes straight in, giving a cool, stiff poster some hand-drawn warmth.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-09.png" alt="Red text talks back"><br><strong>Red text talks back</strong><br>In the winking portrait, the original poster carries the big headline “HER” at the top. In the finished drawing, blue crayon leaves the wispy edges of the hair rough, while crooked red text on the left reads “just me” with a little heart. That red picks up the red lips and talks right back, flipping “HER” into “just me”.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Give red and blue separate jobs first. Blue handles the base, drawing the outlines and filling in hair and clothes. Tomato red grabs attention, so save it for small colour fills, symbols and key text. State plainly in the prompt that the two colours are not split evenly, and the focus stays clear.
+
+Copy this line:
+
+> Off-white lightly textured paper, hand-drawn with thick blue and red crayons only. Wobbly blue lines sketch the outlines with loose hatching for the base layer, tomato red handles small colour fills and key text, and short handwritten phrases mix red and blue. Lines wobble and break, with generous white space.
+
+**When to use it:** Photos with a playful, cheeky edge: a friend pulling a face, a candid shot in sunglasses, or a creative portrait covered in sticky notes.
+
+**Formerly:** Everyday Humor Drawing<br>**Keywords:** Fixed red and blue · Two hand-drawn inks · Childlike humour · Everyday observation · Very pale paper · Handwritten phrase
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 067 prompt.
 
-- **What it looks like:** Whatever colours the photo has, the drawing uses only two fixed inks: a crisp crayon- or ballpoint-like blue and a warm vermilion or tomato red. The photo is reduced to one main action or relationship in thin, loose, slightly crooked lines, with a few small fills and some scattered arrows, short strokes or little marks. The subject sits to one side, surrounded by wide near-white paper. The text is small handwriting with a wobbly baseline: a single word, an exclamation or a sound effect.
-- **Keywords:** Fixed red and blue · Two hand-drawn inks · Childlike humour · Everyday observation · Very pale paper · Handwritten phrase
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 067｜Everyday Humor Drawing: turns the funniest or most touching moment of a photo into a private observation-notebook page drawn in only two fixed hand-drawn inks, a crisp crayon- or ballpoint-like blue and a warm vermilion-to-tomato red, regardless of the photo's colours — thin, loose, slightly crooked lines, small partial fills, arrows and marks, one narrative centre placed off-centre on a near-white paper ground with wide whitespace, and short words, exclamations or onomatopoeia in small, childlike handwriting. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-067 or asks for red-and-blue ink doodles, humorous daily-life sketches or two-colour notebook drawings from a photo.",
+  "skill_description": "XXD Panel 067｜Red-Blue Crayon · Wobbly Line Sketch · Pocket Notebook: turns the funniest or most touching moment of a photo into a private observation-notebook page drawn in only two fixed hand-drawn inks, a crisp crayon- or ballpoint-like blue and a warm vermilion-to-tomato red, regardless of the photo's colours — thin, loose, slightly crooked lines, small partial fills, arrows and marks, one narrative centre placed off-centre on a near-white paper ground with wide whitespace, and short words, exclamations or onomatopoeia in small, childlike handwriting. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-067 or asks for red-and-blue ink doodles, humorous daily-life sketches or two-colour notebook drawings from a photo. Formerly Everyday Humor Drawing.",
   "short_description": "红蓝蜡笔画·徒手抖线速写·随身观察本：只用固定的红蓝两色手绘墨，把照片画成幽默温柔的私人观察笔记",
   "zh-CN": {
     "name": "红蓝蜡笔画·徒手抖线速写·随身观察本",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Everyday Humor Drawing",
+    "name": "Red-Blue Crayon · Wobbly Line Sketch · Pocket Notebook",
+    "old_name": "Everyday Humor Drawing",
+    "open": "Just two crayons on white paper, red and blue. Wobbly blue lines sketch the outline, tomato red fills the spots that matter, and short, crooked phrases sit beside the drawing.",
+    "points": [
+      {
+        "title": "Round sunglasses get a chalky crayon fill",
+        "text": "In the knit-beanie portrait, the original poster is made of flat halftone dots. The finished drawing layers on thick crayon, filling the background of the round sunglass lenses with tomato red and leaving white paper grain peeking through the strokes. With the whole face drawn in blue lines, the two red lenses pull your eyes straight in, giving a cool, stiff poster some hand-drawn warmth.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "Red text talks back",
+        "text": "In the winking portrait, the original poster carries the big headline “HER” at the top. In the finished drawing, blue crayon leaves the wispy edges of the hair rough, while crooked red text on the left reads “just me” with a little heart. That red picks up the red lips and talks right back, flipping “HER” into “just me”.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "Give red and blue separate jobs first. Blue handles the base, drawing the outlines and filling in hair and clothes. Tomato red grabs attention, so save it for small colour fills, symbols and key text. State plainly in the prompt that the two colours are not split evenly, and the focus stays clear.",
+    "trick_prompt": "Off-white lightly textured paper, hand-drawn with thick blue and red crayons only. Wobbly blue lines sketch the outlines with loose hatching for the base layer, tomato red handles small colour fills and key text, and short handwritten phrases mix red and blue. Lines wobble and break, with generous white space.",
+    "when": "Photos with a playful, cheeky edge: a friend pulling a face, a candid shot in sunglasses, or a creative portrait covered in sticky notes.",
     "tagline": "Records a funny moment from your photo as a private notebook page, drawn only in red and blue ink.",
     "look": "Whatever colours the photo has, the drawing uses only two fixed inks: a crisp crayon- or ballpoint-like blue and a warm vermilion or tomato red. The photo is reduced to one main action or relationship in thin, loose, slightly crooked lines, with a few small fills and some scattered arrows, short strokes or little marks. The subject sits to one side, surrounded by wide near-white paper. The text is small handwriting with a wobbly baseline: a single word, an exclamation or a sound effect.",
     "traits": ["Fixed red and blue", "Two hand-drawn inks", "Childlike humour", "Everyday observation", "Very pale paper", "Handwritten phrase"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "日常ユーモア画",
-    "tagline": "赤と青の二色の手描きインクだけで、写真のおもしろい一瞬を私的な観察ノートの一頁にします。",
+    "name": "赤青クレヨン画・ゆらぐ手描きスケッチ・持ち歩き観察ノート",
+    "old_name": "日常ユーモア画",
+    "open": "白い紙の上で使うのは、赤と青のクレヨン2本だけ。よれた青い線で輪郭をとり、大事なところはトマトの赤で塗り、脇にゆがんだ短い言葉を差し込む、ゆらぐ手描きスケッチです。",
+    "points": [
+      {
+        "title": "丸いサングラスの粉っぽいクレヨン塗り",
+        "text": "ニット帽をかぶった人の1枚は、元が平らな印刷の網点です。完成した絵では、太いクレヨンでみっしり塗り込み、丸いサングラスの地色をトマトの赤にして、塗り跡から白い紙の質感をのぞかせています。顔の線はすべて青なので、視線はまず2枚の赤いレンズに引っ張られます。クールで硬いポスターが、一気に手描きならではの温もりを帯びました。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "さらっと逆らう赤い文字",
+        "text": "ウインクしている人の1枚は、元の絵の一番上に大きく「HER」と入っています。青いクレヨンで髪のふちをざらっと不揃いに描き、左側には少し傾けた赤い「just me」と、ハートを1つ添えました。赤い文字が赤い唇の色を受け止めつつ、「HER」（彼女）にさらっと反論して「just me」（ただの私）と言い換えているのが効いています。",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "赤と青は、先に役割を分けておきます。青は下支えの役目にして、輪郭を描いたり、髪や服を塗ったりします。目を引くトマトの赤は、部分的な色付けや記号、大事な文字だけに絞ります。プロンプトに「2色を均等に使わない」とはっきり書いておけば、主役と脇役がくっきり分かれます。",
+    "trick_prompt": "うっすら紙の繊維が見える、ほぼ白の紙面。青と赤の太いクレヨンだけで描いた、ゆらぐ手描きスケッチ。よれた青い線で輪郭とハッチングを描いて下支えし、トマトの赤は部分的な色付けと大事な文字だけに使う。短い手書きの言葉は赤と青を交えて書く。線はゆらぎながら途中で途切れ、余白を広くとる。",
+    "when": "少しおどけた感じの写真。友だちが変顔をしている1枚や、サングラス姿のスナップ、付箋だらけの遊び心のあるポートレートに。",
+    "tagline": "赤と青のクレヨン2色だけで、写真のおもしろい一瞬を自分だけの観察ノート1ページに描き留めます。",
     "look": "元の写真が何色でも、使うのは決まった二色だけです。クレヨンやボールペンのような爽やかな青と、朱色やトマトのような温かい赤。写真は一つの主な動きや関係に絞られ、細くゆるく少し傾いた線で描かれ、ところどころ少しだけ塗り、矢印や短い線、小さな記号が散らばります。主役は片側に寄り、まわりにはほぼ白の紙が大きく広がります。文字は基線の揃わない小さな手書きで、一語、感嘆、擬音などです。",
-    "traits": ["決まった赤と青", "手描きの二色インク", "無邪気なユーモア", "暮らしの観察", "ごく淡い紙", "手書きのひと言"],
+    "traits": ["赤と青に固定", "2色のクレヨン描き", "無邪気なユーモア", "日常の観察", "ほぼ白の紙面", "短い手書きの言葉"],
     "good": [
       "ちょっと笑える日常の一瞬：あくびする犬、風で乱れた髪、つまみ食いする手",
       "人と動物や物の小さなやりとり：ハトにえさをやる、大きなスイカを抱える、猫とにらめっこ",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "일상 유머 그림",
-    "tagline": "빨강과 파랑 두 가지 손그림 잉크만으로 사진 속 재미있는 순간을 사적인 관찰 노트 한 장으로 기록합니다.",
+    "name": "빨강 파랑 크레용 그림 · 떨리는 선화 · 관찰 노트",
+    "old_name": "일상 유머 그림",
+    "open": "하얀 종이 위에 빨강과 파랑 크레용 두 자루만 썼어요. 비뚤어진 파란 선으로 윤곽을 따고, 중요한 곳만 토마토 레드로 칠한 다음 옆에 삐뚤빼뚤한 짧은 문장을 적어 넣었어요.",
+    "points": [
+      {
+        "title": "크레용 가루 질감을 살린 동그란 선글라스",
+        "text": "니트 모자를 쓴 사람 그림이에요. 원본 포스터는 고른 인쇄 망점으로 되어 있었지만, 완성본에선 두툼한 크레용으로 동그란 선글라스 바탕을 토마토 레드로 빽빽하게 칠했어요. 칠한 자국 사이로 하얀 종이 결이 비치고, 얼굴 나머지는 온통 파란 선이라 시선이 먼저 양쪽 빨간 렌즈로 확 끌려요. 차갑고 딱딱하던 포스터가 단숨에 손맛 살아 있는 따뜻한 그림이 됐어요.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "슬쩍 반대로 받아친 빨간 글씨",
+        "text": "윙크하는 사람 그림이에요. 원래 포스터 위쪽에는 큰 글씨 'HER'가 놓여 있었어요. 완성본에선 파란 크레용으로 잔머리 가장자리를 거칠게 살리고, 왼쪽엔 빨간 글씨 'just me'를 비스듬히 적은 뒤 하트를 하나 곁들였어요. 이 빨간 글씨가 빨간 입술과 색이 딱 이어지면서, 장난스럽게 반대로 받아쳐 '그녀'를 '그냥 나'로 바꿔 놓았어요.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "빨강과 파랑의 역할부터 나눠 주세요. 파란색이 기본을 맡아 윤곽을 따고 머리카락과 옷을 칠하고, 눈에 띄는 토마토 레드는 부분 채색과 기호, 중요한 글자에만 쓰는 거예요. 프롬프트에 두 색의 비중을 똑같이 두지 않는다고 딱 정해 두면 주역과 조연이 한눈에 갈려요.",
+    "trick_prompt": "은은한 종이 결이 있는 미색 종이, 파랑과 빨강 굵은 크레용만 쓴 손그림; 비뚤어진 파란 선으로 윤곽과 해칭을 넣어 바탕을 잡고, 토마토 레드로 부분 채색과 강조 글자 표현, 짧은 손글씨 문장은 빨강과 파랑 혼용; 흔들리고 끊기는 선, 넓은 여백.",
+    "when": "살짝 장난기 도는 사진: 친구의 익살스러운 표정, 선글라스를 낀 스냅, 메모지를 잔뜩 붙인 기발한 인물 사진.",
+    "tagline": "빨강과 파랑 두 색 크레용만 쓴 손그림으로 사진 속 재미있는 한 순간을 개인 관찰 노트 한 장에 기록합니다.",
     "look": "원래 사진이 어떤 색이든 그림에는 정해진 두 가지 잉크만 씁니다. 크레용이나 볼펜 같은 산뜻한 파랑과 주홍이나 토마토 같은 따뜻한 빨강입니다. 사진은 주요 동작이나 관계 하나로 줄어들어 가늘고 느슨하며 조금 삐뚤어진 선으로 그려지고, 군데군데 조금 칠한 곳과 화살표, 짧은 선, 작은 기호가 흩어집니다. 주인공은 한쪽에 놓이고 주변에는 거의 흰 종이가 넓게 펼쳐집니다. 글자는 기준선이 들쭉날쭉한 작은 손글씨로, 한 단어나 감탄사, 의성어 정도입니다.",
-    "traits": ["고정된 빨강·파랑", "손그림 두 잉크", "천진한 유머", "생활 관찰", "아주 연한 종이", "손글씨 한마디"],
+    "traits": ["빨강·파랑 고정", "2색 크레용 손그림", "아이 같은 유머", "일상 관찰", "아주 연한 종이 바탕", "짧은 손글씨 문장"],
     "good": [
       "조금 웃긴 일상의 순간: 하품하는 강아지, 바람에 헝클어진 머리, 몰래 집어 먹는 손",
       "사람과 동물, 물건 사이의 작은 교감: 비둘기 모이 주기, 커다란 수박 껴안기, 고양이와 눈싸움",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "رسم الفكاهة اليومية",
-    "tagline": "يدوّن لحظة طريفة من صورتك صفحةً في دفتر ملاحظات شخصي، مرسومة بالحبر الأحمر والأزرق فقط.",
+    "name": "رسم بأقلام شمعية حمراء وزرقاء · تخطيط حر مرتعش · دفتر الجيب",
+    "old_name": "رسم الفكاهة اليومية",
+    "open": "على ورق أبيض، لا يُستخدم سوى قلمين شمعيين: أحمر وأزرق. ترسم الخطوط الزرقاء المعوجّة محيط الشكل، ويغطي أحمر الطماطم المواضع الأهم، وتظهر بجانب الرسم عبارات قصيرة بخط غير مستوٍ.",
+    "points": [
+      {
+        "title": "ملمس شمعي يكسو النظارة الشمسية الدائرية",
+        "text": "في صورة الشخص الذي يرتدي القبعة الصوفية، يتكوّن الأصل من نقاط هافتون مسطحة. أما الرسم، فيلوّن عدستي النظارة الشمسية الدائرية بضربات كثيفة من قلم شمعي سميك بلون أحمر الطماطم، ويترك ملمس الورق الأبيض يطل من بينها. ولأن الوجه كله بخطوط زرقاء، تنجذب العين أولاً إلى العدستين الحمراوين. وهكذا يتحول الملصق البارد الصارم إلى رسم يدوي دافئ.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "عبارة حمراء تعاكس العنوان",
+        "text": "في صورة الشخص الذي يغمز، تعلو الأصل كلمة «HER» بحجم كبير. وفي الرسم، يخطّ القلم الشمعي الأزرق أطراف الشعر المتطاير بخشونة، وعلى اليسار تُكتب عبارة «just me» الحمراء بميل مع قلب صغير. تتجاوب العبارة الحمراء مع الشفتين الحمراوين، وتعاكس العنوان فتحوّل «هي» إلى «أنا فقط».",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "وزّع الأدوار بين اللونين منذ البداية: يتكفل الأزرق بالأساس فيرسم محيط الشكل ويلوّن الشعر والملابس، أما أحمر الطماطم اللافت فيُترك للتلوين الجزئي والرموز والكلمات المهمة فقط. وإذا اشترطت في الموجّه ألا يُوزّع اللونان بالتساوي، اتضح الفرق بين الرئيسي والثانوي فوراً.",
+    "trick_prompt": "ورق شبه أبيض ذو ملمس خفيف، رسم يدوي بقلمين شمعيين سميكين، أزرق وأحمر فقط؛ خطوط زرقاء معوجّة ترسم محيط الشكل، وتهشير أزرق كطبقة أساسية، ولمسات جزئية من أحمر الطماطم للتلوين والكلمات المهمة، وعبارات قصيرة بخط اليد بعضها بالأحمر وبعضها بالأزرق؛ خطوط مرتعشة ومتقطعة، ومساحة بيضاء واسعة.",
+    "when": "صور ذات طابع ساخر خفيف: أصدقاء بتعابير وجه مضحكة، لقطات عفوية بنظارات شمسية، وصور شخصية إبداعية تغطيها ملاحظات لاصقة.",
+    "tagline": "يدوّن لحظة طريفة من صورتك في صفحة من دفتر ملاحظات شخصي، مرسومة يدوياً بقلم شمعي أحمر وآخر أزرق فقط.",
     "look": "أياً كانت ألوان الصورة، لا يستخدم الرسم إلا حبرين ثابتين: أزرق منعش يشبه أقلام الشمع أو القلم الجاف، وأحمر دافئ بين القرمزي ولون الطماطم. تُختزل الصورة إلى حركة أو علاقة رئيسية واحدة بخطوط رفيعة مرتخية مائلة قليلاً، مع تعبئة صغيرة هنا وهناك وأسهم وخطوط قصيرة ورموز صغيرة متناثرة. يقف العنصر في جانب، تحيط به مساحة واسعة من ورق قريب من الأبيض. النص بخط يد صغير على سطر متعرّج: كلمة واحدة أو تعجّب أو صوت محاكٍ.",
-    "traits": ["أحمر وأزرق ثابتان", "حبران مرسومان باليد", "فكاهة طفولية", "ملاحظة يومية", "ورق فاتح جداً", "عبارة بخط اليد"],
+    "traits": ["أحمر وأزرق ثابتان", "رسم يدوي بقلمين شمعيين", "فكاهة بريئة", "رصد الحياة اليومية", "ورق شبه أبيض", "عبارات قصيرة بخط اليد"],
     "good": [
       "لحظات يومية طريفة: كلب يتثاءب، شعر بعثرته الريح، يد تختلس لقمة",
       "تفاعلات صغيرة بين الناس والحيوانات والأشياء: إطعام الحمام، احتضان بطيخة ضخمة، تحديق متبادل مع قطة",
